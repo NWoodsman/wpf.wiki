@@ -20,7 +20,7 @@ The term *Application Programming Interface* (API) is used extensively in the wi
 
 The wiki is organized into three main sections: 
 
-### 1. *Definitions* and *Overhead*
+### [1. *Definitions* and *Overhead*](0-Definitions-And-Overhead.md)
 
 - This section introduces two subsections, *Definitions* and *Overhead*.
 
@@ -30,7 +30,7 @@ The wiki is organized into three main sections:
   - *Overhead* is defined as "everything that this documentation refers to that is otherwise not documented herein."
     - The purpose of *Overhead* is to provide developers with the range of concepts, repositories, and other external things referred-to within the source code but defined *externally*, outside the repository.
 
-### 2. Critical Path
+### [2. Critical Path]()
 
  - *Critical path* is defined as "the steps for a single developer to turn the repository source code in to a  dynamic linked library (.dll) or Nuget package that can be used in a business application".
 
@@ -45,7 +45,7 @@ The wiki is organized into three main sections:
 	- The *critical path*  focuses strictly on delivering the API code that a user expects to interact with from their own project.
 	- While subjects like "generating API documentation" contribute to the API, the *critical path* only focuses on establishing the ability for the developer to compile functional executable code that mirrors the stable releases.
 
-### 3. The WPF Ecosystem
+### [3. The WPF Ecosystem]()
 
  - The *WPF Ecosystem* is defined as "the wider system of tools, workflows, and practices employed in production of WPF".
 

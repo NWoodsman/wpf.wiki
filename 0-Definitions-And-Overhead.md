@@ -15,6 +15,10 @@ If a particular term or concept is native to WPF, it will be found within the *0
 
 ***
 
-Proceed to the sub-section [0.1 - Definitions](0.1-Definitions.md) to learn about terminology specific to WPF.
+### Proceed to the sub-section [0.1 - Definitions](0.1-Definitions.md) to learn about terminology specific to WPF.
 
-Proceed to the sub-section [0.2 - Overhead](0.2-Overhead.md) to learn about external references that appear in the WPF project and repository.
+This section will introduce terminology found within the Dot Net ecosystem and the relationship of these topics to WPF.
+
+### Proceed to the sub-section [0.2 - Overhead](0.2-Overhead.md) to learn about external references that appear in the WPF project and repository.
+
+This section will introduce topics relevant to WPF that are part of the broader software engineering ecosystem that appear within the project and repository.
